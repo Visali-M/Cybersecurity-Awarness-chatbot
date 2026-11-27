@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CyberGuard – Cybersecurity Awareness Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <div class="logo">🛡️</div>
+        <div>
+          <h1>CyberGuard</h1>
+          <p>Your cybersecurity awareness assistant</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="themeBtn" title="Toggle theme">🌓</button>
+        <button id="clearBtn" title="Clear chat">🗑️</button>
+      </div>
+    </header>
+
+    <main id="chat" aria-live="polite"></main>
+
+    <div class="chips" id="chips">
+      <button>How to spot a phishing email?</button>
+      <button>Make a strong password</button>
+      <button>What is 2FA / MFA?</button>
+      <button>UPI fraud — what to do?</button>
+      <button>Is public Wi-Fi safe?</button>
+    </div>
+
+    <form id="form" autocomplete="off">
+      <input id="input" type="text" maxlength="1500" placeholder="Ask about phishing, passwords, malware…" required />
+      <button id="send" type="submit">Send</button>
+    </form>
+    <footer>AI can make mistakes. For real incidents in India call <b>1930</b> or visit cybercrime.gov.in</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
